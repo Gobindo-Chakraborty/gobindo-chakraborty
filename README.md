@@ -89,9 +89,11 @@ I enjoy turning ideas and designs into functional products, working across front
 <p align="left">
   <a href="mailto:gobindochakraborty108@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a><a href="https://www.linkedin.com/in/gobindo-chakraborty/">
+  </a>
+  <a href="https://www.linkedin.com/in/gobindo-chakraborty/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a><a href="https://x.com/hellogbc723">
+  </a>
+  <a href="https://x.com/hellogbc723">
     <img src="https://img.shields.io/badge/X-Follow-black?style=for-the-badge&logo=x&logoColor=white" alt="X" />
   </a>
 </p>
