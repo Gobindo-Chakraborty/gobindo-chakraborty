@@ -87,7 +87,7 @@ I enjoy turning ideas and designs into functional products, working across front
 ## Connect With Me
 
 <p align="left">
-  <a href="mailto:gobindochakraborty108@gmail.com">
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=gobindochakraborty108@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
   <a href="https://www.linkedin.com/in/gobindo-chakraborty/">
